@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+var app = require("../app");
+var port = 3001;
+app.set("port", port);
+app.listen(port, function() {
+    console.log("Server running at http://localhost:" + port);
+});
